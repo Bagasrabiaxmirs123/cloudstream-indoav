@@ -1,0 +1,8 @@
+{
+  "name": "IndoAV CloudStream Repo",
+  "description": "Ekstensi CloudStream untuk indoav.com",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Bagasrabiaxmirs123/cloudstream-indoav/main/plugins.json"
+  ]
+}
